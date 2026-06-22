@@ -1,0 +1,41 @@
+/* Estilos generales para párrafos */
+p {
+    color: blue;
+    font-size: 10px;
+    letter-spacing: -0.5px;
+}
+
+/* Párrafo específico */
+#parrafo1 {
+    color: green;
+}
+
+/* Tarjetas */
+.card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.card:hover {
+    background-color: #f8fafc;
+    cursor: pointer;
+}
+
+/* Encabezado */
+#header {
+    background-color: rgb(125, 198, 229);
+    transition: background-color 0.3s ease;
+}
+
+#header:hover {
+    background-color: rgb(94, 91, 255);
+}
+
+/* Título */
+.titulo {
+    text-align: center;
+    font-weight: bold;
+}
